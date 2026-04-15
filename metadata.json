@@ -1,0 +1,7 @@
+{
+  "name": "GEMINI PODCAST STUDIO . 3.0 KR JP ENG",
+  "description": "Professional AI Podcast Generator that transforms long Vietnamese stories into multi-role dialogues with Host, Doctor, and Guest characters, supporting multiple output languages.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
